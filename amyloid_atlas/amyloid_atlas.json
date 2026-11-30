@@ -56,6 +56,14 @@
     "Reference":"Song et al., 2025"
   },
   {
+    "emd_id":"58923",
+    "resolution":2.65,
+    "pdb_id":"32iq",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140), human, recombinant, pH 7.0, type 8\/9",
+    "Residues Ordered":"47-98",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"7619",
     "resolution":3.6,
     "pdb_id":"6cu8",
@@ -110,6 +118,22 @@
     "sample":"\u03b1-synuclein - human, G14R mutation, recombinant",
     "Residues Ordered":"12-21,36-100",
     "Reference":"Br\u00fccke et al., 2024"
+  },
+  {
+    "emd_id":"59649",
+    "resolution":2.74,
+    "pdb_id":"33xc",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, type 1m",
+    "Residues Ordered":"9-17,26-99",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"58926",
+    "resolution":2.89,
+    "pdb_id":"32it",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140) in 19:1 ratio, human, recombinant, pH 7.4, type 1m",
+    "Residues Ordered":"9-17, 27-33, 36-99",
+    "Reference":"Frey et al., 2026"
   },
   {
     "emd_id":"16188",
@@ -182,6 +206,14 @@
     "sample":"\u03b1-synuclein - human, G51D, A53T mutations, acetylated N-terminus, recombinant, PM2",
     "Residues Ordered":"37-98",
     "Reference":"Reference not found, 2025"
+  },
+  {
+    "emd_id":"58908",
+    "resolution":2.89,
+    "pdb_id":"32ib",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140) in 19:1 ratio, human, recombinant, pH 7.4, type 1D",
+    "Residues Ordered":"26-99",
+    "Reference":"Frey et al., 2026"
   },
   {
     "emd_id":"61383",
@@ -432,6 +464,14 @@
     "Reference":"Reference not found, 2023"
   },
   {
+    "emd_id":"58909",
+    "resolution":2.26,
+    "pdb_id":"32ic",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140), human, recombinant, pH 7.4, layer-traversing fold, type 1D",
+    "Residues Ordered":"36-93",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"75514",
     "resolution":3.18,
     "pdb_id":"10xu",
@@ -462,14 +502,6 @@
     "sample":"\u03b1-synuclein - human, G51D, A53T mutations, acetylated N-terminus, recombinant, low salt",
     "Residues Ordered":"37-97",
     "Reference":"Reference not found, 2025"
-  },
-  {
-    "emd_id":"56114",
-    "resolution":3.43,
-    "pdb_id":"9tpt",
-    "sample":"\u03b1-synuclein - human, E83Q mutation, recombinant",
-    "Residues Ordered":"36-100",
-    "Reference":"Shafiei et al., 2025"
   },
   {
     "emd_id":"76269",
@@ -616,12 +648,28 @@
     "Reference":"Ni et al., 2019"
   },
   {
+    "emd_id":"58907",
+    "resolution":2.71,
+    "pdb_id":"32ia",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.4, type 1A, variant 2",
+    "Residues Ordered":"37-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"6988",
     "resolution":3.07,
     "pdb_id":"6a6b",
     "sample":"\u03b1-synuclein - human, N-acetylated, 1-140, recombinant",
     "Residues Ordered":"37-99",
     "Reference":"Li et al., 2018"
+  },
+  {
+    "emd_id":"58921",
+    "resolution":2.52,
+    "pdb_id":"32io",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140) in 19:1 ratio, human, recombinant, pH 7.0, type 1A",
+    "Residues Ordered":"39-92",
+    "Reference":"Frey et al., 2026"
   },
   {
     "emd_id":"38862",
@@ -664,6 +712,14 @@
     "Reference":"Shimogawa et al., 2025"
   },
   {
+    "emd_id":"58914",
+    "resolution":2.92,
+    "pdb_id":"32ih",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 45, type 1A",
+    "Residues Ordered":"43-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"7618",
     "resolution":3.5,
     "pdb_id":"6cu7",
@@ -678,6 +734,14 @@
     "sample":"\u03b1-synuclein - human, N-acetylated, 1-122, recombinant",
     "Residues Ordered":"39-97",
     "Reference":"Ni et al., 2019"
+  },
+  {
+    "emd_id":"58906",
+    "resolution":2.83,
+    "pdb_id":"32hz",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.4, type 1A, variant 1",
+    "Residues Ordered":"40-98",
+    "Reference":"Frey et al., 2026"
   },
   {
     "emd_id":"62257",
@@ -840,6 +904,22 @@
     "Reference":"Monistrol et al., 2024 Biorxiv"
   },
   {
+    "emd_id":"58917",
+    "resolution":2.71,
+    "pdb_id":"32ik",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 45, type 1\/7",
+    "Residues Ordered":"36-96",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"58922",
+    "resolution":2.2,
+    "pdb_id":"32ip",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140) in 1:1 ratio, human, recombinant, pH 7.0, type 1\/7",
+    "Residues Ordered":"37-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"19184",
     "resolution":3.3,
     "pdb_id":"8ri9",
@@ -960,6 +1040,22 @@
     "Reference":"Sun et al., 2021"
   },
   {
+    "emd_id":"58924",
+    "resolution":3.21,
+    "pdb_id":"32ir",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.4, strong agitation, type 6m",
+    "Residues Ordered":"36-83",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"58925",
+    "resolution":3.17,
+    "pdb_id":"32is",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.4, strong agitation, type 6B",
+    "Residues Ordered":"36-44, 47-83",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"31707",
     "resolution":3.3,
     "pdb_id":"7v4c",
@@ -1000,19 +1096,115 @@
     "Reference":"Guerrero-Ferreira et al., 2019"
   },
   {
-    "emd_id":"12265",
-    "resolution":3.43,
-    "pdb_id":"7ncg",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Multiple System Atrophy Case 2, fold A, doublet type 2",
-    "Residues Ordered":"37-97",
-    "Reference":"L\u00f6vestam et al., 2021"
-  },
-  {
     "emd_id":"12267",
     "resolution":3.55,
     "pdb_id":"7nci",
     "sample":"\u03b1-synuclein - human, recombinant, seeded from Multiple System Atrophy Case 1, fold B, doublet type 2",
     "Residues Ordered":"14-25, 36-91",
+    "Reference":"L\u00f6vestam et al., 2021"
+  },
+  {
+    "emd_id":"27086",
+    "resolution":3.1,
+    "pdb_id":"8cyw",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 3, Fibril Class 2b, compact pore, type 1 warp",
+    "Residues Ordered":"14-25,36-96",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"53884",
+    "resolution":3.4,
+    "pdb_id":"9rb3",
+    "sample":"\u03b1-synuclein - human, A53T mutation, recombinant, fibril type 1",
+    "Residues Ordered":"14-24,35-98",
+    "Reference":"So et al., 2026"
+  },
+  {
+    "emd_id":"58830",
+    "resolution":2.86,
+    "pdb_id":"32ed",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 23, type 2B",
+    "Residues Ordered":"14-25,36-96",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"27082",
+    "resolution":4.2,
+    "pdb_id":"8cyr",
+    "sample":"\u03b1-synuclein - human, recombinant, spontaneous control",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"27083",
+    "resolution":3.1,
+    "pdb_id":"8cys",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 1, Fibril Class 2b, extended pore, type 2 warp",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"27085",
+    "resolution":3.5,
+    "pdb_id":"8cyv",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 2, Fibril Class 2b, extended pore, type 1 & 2 warp",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"27088",
+    "resolution":3.1,
+    "pdb_id":"8cyy",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 5, Fibril Class 2b, extended pore, type 1 & 2 warps",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"27089",
+    "resolution":2.9,
+    "pdb_id":"8cz0",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 7, Fibril Class 2b, extended pore, type 1 warp",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"27090",
+    "resolution":3.0,
+    "pdb_id":"8cz1",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 7, Fibril Class 2b, extended pore, type 2 warp",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"27092",
+    "resolution":3.2,
+    "pdb_id":"8cz3",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 10, Fibril Class 2b, extended pore, type 1 warp",
+    "Residues Ordered":"15-24,36-97",
+    "Reference":"Sokratian et al., 2023 BioRxiv"
+  },
+  {
+    "emd_id":"58912",
+    "resolution":2.32,
+    "pdb_id":"32if",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140) in 1:1 ratio, human, recombinant, pH 7.0, type 2B-NS",
+    "Residues Ordered":"35-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"71836",
+    "resolution":3.06,
+    "pdb_id":"9pt9",
+    "sample":"\u03b1-synuclein - human, recombinant, polymorph B",
+    "Residues Ordered":"36-97",
+    "Reference":"Shimogawa et al., 2025"
+  },
+  {
+    "emd_id":"12265",
+    "resolution":3.43,
+    "pdb_id":"7ncg",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Multiple System Atrophy Case 2, fold A, doublet type 2",
+    "Residues Ordered":"37-97",
     "Reference":"L\u00f6vestam et al., 2021"
   },
   {
@@ -1120,92 +1312,12 @@
     "Reference":"Fan et al., 2023"
   },
   {
-    "emd_id":"27086",
-    "resolution":3.1,
-    "pdb_id":"8cyw",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 3, Fibril Class 2b, compact pore, type 1 warp",
-    "Residues Ordered":"14-25,36-96",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"53884",
-    "resolution":3.4,
-    "pdb_id":"9rb3",
-    "sample":"\u03b1-synuclein - human, A53T mutation, recombinant, fibril type 1",
-    "Residues Ordered":"14-24,35-98",
-    "Reference":"So et al., 2026"
-  },
-  {
     "emd_id":"53887",
     "resolution":3.64,
     "pdb_id":"9rb8",
     "sample":"\u03b1-synuclein - human, wild type, recombinant, fibril WT3-1",
     "Residues Ordered":"37-80",
     "Reference":"So et al., 2026"
-  },
-  {
-    "emd_id":"27082",
-    "resolution":4.2,
-    "pdb_id":"8cyr",
-    "sample":"\u03b1-synuclein - human, recombinant, spontaneous control",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"27083",
-    "resolution":3.1,
-    "pdb_id":"8cys",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 1, Fibril Class 2b, extended pore, type 2 warp",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"27085",
-    "resolution":3.5,
-    "pdb_id":"8cyv",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 2, Fibril Class 2b, extended pore, type 1 & 2 warp",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"27088",
-    "resolution":3.1,
-    "pdb_id":"8cyy",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 5, Fibril Class 2b, extended pore, type 1 & 2 warps",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"27089",
-    "resolution":2.9,
-    "pdb_id":"8cz0",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 7, Fibril Class 2b, extended pore, type 1 warp",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"27090",
-    "resolution":3.0,
-    "pdb_id":"8cz1",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 7, Fibril Class 2b, extended pore, type 2 warp",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"27092",
-    "resolution":3.2,
-    "pdb_id":"8cz3",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Dementia with Lewy Bodies Case 10, Fibril Class 2b, extended pore, type 1 warp",
-    "Residues Ordered":"15-24,36-97",
-    "Reference":"Sokratian et al., 2023 BioRxiv"
-  },
-  {
-    "emd_id":"71836",
-    "resolution":3.06,
-    "pdb_id":"9pt9",
-    "sample":"\u03b1-synuclein - human, recombinant, polymorph B",
-    "Residues Ordered":"36-97",
-    "Reference":"Shimogawa et al., 2025"
   },
   {
     "emd_id":"32637",
@@ -1240,6 +1352,14 @@
     "Reference":"So et al., 2026"
   },
   {
+    "emd_id":"58913",
+    "resolution":2.63,
+    "pdb_id":"32ig",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 6.3, type 2E-NS",
+    "Residues Ordered":"36-96",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"4994",
     "resolution":3.1,
     "pdb_id":"6rt0",
@@ -1254,6 +1374,22 @@
     "sample":"\u03b1-synuclein - human, recombinant, polymorph 2a",
     "Residues Ordered":"14-25, 36-96",
     "Reference":"Guerrero-Ferreira et al., 2019"
+  },
+  {
+    "emd_id":"58821",
+    "resolution":2.6,
+    "pdb_id":"32ds",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 23, type 2A",
+    "Residues Ordered":"14-25, 35-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"58918",
+    "resolution":3.02,
+    "pdb_id":"32il",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 45, type 2A",
+    "Residues Ordered":"14-24, 36-97",
+    "Reference":"Frey et al., 2026"
   },
   {
     "emd_id":"52165",
@@ -1272,60 +1408,12 @@
     "Reference":"Reference not found, 2026"
   },
   {
-    "emd_id":"52458",
-    "resolution":3.7,
-    "pdb_id":"9hxa",
-    "sample":"\u03b1-synuclein - human, K58N mutation, recombinant",
-    "Residues Ordered":"36-97",
-    "Reference":"Al-Azzani et al., 2025"
-  },
-  {
-    "emd_id":"20759",
-    "resolution":2.5,
-    "pdb_id":"6ufr",
-    "sample":"\u03b1-synuclein - human, E46K mutant, recombinant",
-    "Residues Ordered":"36-98",
-    "Reference":"Boyer et al., 2020"
-  },
-  {
-    "emd_id":"17693",
-    "resolution":3.41,
-    "pdb_id":"8pix",
-    "sample":"\u03b1-synuclein - human, recombinant, pH 5.8, type 3C",
-    "Residues Ordered":"33-97",
-    "Reference":"Frey et al., 2024"
-  },
-  {
-    "emd_id":"12264",
-    "resolution":3.47,
-    "pdb_id":"7nca",
-    "sample":"\u03b1-synuclein - human, recombinant, seeded from Multiple System Atrophy Case 2, fold A, doublet type 1",
-    "Residues Ordered":"37-97",
-    "Reference":"L\u00f6vestam et al., 2021"
-  },
-  {
-    "emd_id":"71839",
-    "resolution":3.0,
-    "pdb_id":"9ptc",
-    "sample":"\u03b1-synuclein - human, recombinant, K80 is 100% acetylated, polymorph A",
-    "Residues Ordered":"33-97",
-    "Reference":"Shimogawa et al., 2025"
-  },
-  {
-    "emd_id":"33332",
-    "resolution":3.0,
-    "pdb_id":"7xo0",
-    "sample":"\u03b1-synuclein - recombinant, human, seeded from a Parkinson's Disease patient, mid-to-late stage 1, minor polymorph",
-    "Residues Ordered":"36-97",
-    "Reference":"Fan et al., 2023"
-  },
-  {
-    "emd_id":"33334",
-    "resolution":3.0,
-    "pdb_id":"7xo2",
-    "sample":"\u03b1-synuclein - recombinant, human, seeded from a Parkinson's Disease patient, mid-to-late stage 4, minor polymorph",
-    "Residues Ordered":"36-97",
-    "Reference":"Fan et al., 2023"
+    "emd_id":"19462",
+    "resolution":3.4,
+    "pdb_id":"8rrr",
+    "sample":"\u03b1-synuclein - human, recombinant",
+    "Residues Ordered":"14-25,36-97",
+    "Reference":"Monistrol et al., 2024 Biorxiv"
   },
   {
     "emd_id":"12266",
@@ -1384,12 +1472,76 @@
     "Reference":"Shimogawa et al., 2025"
   },
   {
-    "emd_id":"19462",
-    "resolution":3.4,
-    "pdb_id":"8rrr",
-    "sample":"\u03b1-synuclein - human, recombinant",
-    "Residues Ordered":"14-25,36-97",
-    "Reference":"Monistrol et al., 2024 Biorxiv"
+    "emd_id":"52458",
+    "resolution":3.7,
+    "pdb_id":"9hxa",
+    "sample":"\u03b1-synuclein - human, K58N mutation, recombinant",
+    "Residues Ordered":"36-97",
+    "Reference":"Al-Azzani et al., 2025"
+  },
+  {
+    "emd_id":"58911",
+    "resolution":2.86,
+    "pdb_id":"32ie",
+    "sample":"\u03b1-synuclein - (1-140) and (5-140) in 1:1 ratio, human, recombinant, pH 7.0, type 2A-NS",
+    "Residues Ordered":"36-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"20759",
+    "resolution":2.5,
+    "pdb_id":"6ufr",
+    "sample":"\u03b1-synuclein - human, E46K mutant, recombinant",
+    "Residues Ordered":"36-98",
+    "Reference":"Boyer et al., 2020"
+  },
+  {
+    "emd_id":"71839",
+    "resolution":3.0,
+    "pdb_id":"9ptc",
+    "sample":"\u03b1-synuclein - human, recombinant, K80 is 100% acetylated, polymorph A",
+    "Residues Ordered":"33-97",
+    "Reference":"Shimogawa et al., 2025"
+  },
+  {
+    "emd_id":"17693",
+    "resolution":3.41,
+    "pdb_id":"8pix",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 5.8, type 3C",
+    "Residues Ordered":"33-97",
+    "Reference":"Frey et al., 2024"
+  },
+  {
+    "emd_id":"58905",
+    "resolution":2.92,
+    "pdb_id":"32hy",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 5.8, type 3C",
+    "Residues Ordered":"36-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"12264",
+    "resolution":3.47,
+    "pdb_id":"7nca",
+    "sample":"\u03b1-synuclein - human, recombinant, seeded from Multiple System Atrophy Case 2, fold A, doublet type 1",
+    "Residues Ordered":"37-97",
+    "Reference":"L\u00f6vestam et al., 2021"
+  },
+  {
+    "emd_id":"33332",
+    "resolution":3.0,
+    "pdb_id":"7xo0",
+    "sample":"\u03b1-synuclein - recombinant, human, seeded from a Parkinson's Disease patient, mid-to-late stage 1, minor polymorph",
+    "Residues Ordered":"36-97",
+    "Reference":"Fan et al., 2023"
+  },
+  {
+    "emd_id":"33334",
+    "resolution":3.0,
+    "pdb_id":"7xo2",
+    "sample":"\u03b1-synuclein - recombinant, human, seeded from a Parkinson's Disease patient, mid-to-late stage 4, minor polymorph",
+    "Residues Ordered":"36-97",
+    "Reference":"Fan et al., 2023"
   },
   {
     "emd_id":"45651",
@@ -1488,6 +1640,22 @@
     "Reference":"Frey et al., 2024"
   },
   {
+    "emd_id":"58842",
+    "resolution":2.8,
+    "pdb_id":"32ep",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 23, type 5A",
+    "Residues Ordered":"1-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
+    "emd_id":"58919",
+    "resolution":2.86,
+    "pdb_id":"32im",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 45, type 5A",
+    "Residues Ordered":"1-97",
+    "Reference":"Frey et al., 2026"
+  },
+  {
     "emd_id":"60232",
     "resolution":3.5,
     "pdb_id":"8zlp",
@@ -1510,6 +1678,14 @@
     "sample":"\u03b1-synuclein - human, recombinant, grown in artificial cerebrospinal fluid",
     "Residues Ordered":"1-99",
     "Reference":"Snieckute et al., 2025"
+  },
+  {
+    "emd_id":"58845",
+    "resolution":2.66,
+    "pdb_id":"32er",
+    "sample":"\u03b1-synuclein - human, recombinant, pH 7.0, sample 23, type 5B",
+    "Residues Ordered":"1-97",
+    "Reference":"Frey et al., 2026"
   },
   {
     "emd_id":"15370",
